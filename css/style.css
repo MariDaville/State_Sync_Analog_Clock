@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #000000, #010379);
+    font-family: Arial, sans-serif;
+  }
+  
+  .container {
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    /* box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;    background-color: rgba(184, 179, 179, 0.281); */
+  }
+  
+  canvas {
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    background-color: white;
+
+  }
+  
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+  }
+
+  button:hover{
+    /* margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer; */
+    background: #d1d0d0;
+    color: rgb(29, 27, 27);
+
+  }
+
+  #clockCanvas
+  {
+    width: 300px;
+    height: 300px;
+  }
+
+  .clockContainer
+  {
+    color: aliceblue;
+    text-align: center;
+    justify-content: space-evenly;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;    background-color: rgba(184, 179, 179, 0.281);
+
+  }
+  .clockContainer:hover
+  {
+    box-shadow: rgba(18, 2, 247, 0.56) 0px 22px 70px 4px;
+  }
